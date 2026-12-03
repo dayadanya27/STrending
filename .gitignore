@@ -1,5 +1,8 @@
 .venv/
+.venv_new/
+.venv311/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+5601d7f89543.pdf
